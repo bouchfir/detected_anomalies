@@ -1,0 +1,2 @@
+timestamp,source_ip,destination_ip,protocol,port,bytes,duration,flags,anomaly_score,is_anomaly,hour
+2023-11-15 08:25:04,192.168.1.42,142.250.190.46,HTTPS,443.0,1536,3.12,ACK,-0.01717115987677653,-1,8
